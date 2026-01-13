@@ -1,0 +1,7 @@
+div.container{
+    display: block;
+}
+
+.task-complete{
+    text-decoration: line-through;
+}
